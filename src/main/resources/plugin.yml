@@ -1,0 +1,32 @@
+name: HoloRace
+version: '${project.version}'
+main: online.racesmp.holorace.HoloRace
+api-version: '1.21'
+folia-supported: true
+authors: [ RaceSMP ]
+description: Race/Chủng tộc system cho RaceSMP
+
+softdepend:
+  - PlaceholderAPI
+
+commands:
+  holorace:
+    description: Lệnh chính của HoloRace
+    usage: /holorace <help|check|give|resetrace|chonrace>
+
+permissions:
+  holorace.admin:
+    description: Quyền admin HoloRace
+    default: op
+  holorace.give:
+    description: Quyền give item random race
+    default: op
+  holorace.resetrace:
+    description: Quyền reset race người chơi
+    default: op
+  holorace.chonrace:
+    description: Quyền chọn race thủ công
+    default: op
+  holorace.cooldown.bypass:
+    description: Bỏ qua cooldown random race (OP)
+    default: op

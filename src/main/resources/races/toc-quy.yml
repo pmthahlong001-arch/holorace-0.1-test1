@@ -1,0 +1,14 @@
+# Tộc Quỷ - HoloRace
+name: "&4&lTộc Quỷ"
+id: toc-quy
+
+description:
+  - "&7Uống máu kẻ thù để tồn tại!"
+  - ""
+  - "&ePassive: &fVampire Strike"
+  - "&7- Mỗi &e10 crit hit &7hút &e30% máu"
+  - "&7  đối phương (đối phương không mất máu)"
+  - "&ePassive Ban Đêm: &fSpeed II vĩnh viễn"
+
+icon: WITHER_SKELETON_SKULL
+color: "AA0000"

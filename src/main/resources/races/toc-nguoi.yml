@@ -1,0 +1,25 @@
+# Tộc Người - HoloRace
+# File race: đặt vào thư mục /races/ là plugin tự nhận
+
+# Tên hiển thị (hỗ trợ màu &), dùng cho API %holorace_namerace%
+name: "&f&lTộc Người"
+
+# ID race (phải trùng tên file, không dấu, không space)
+id: toc-nguoi
+
+# Mô tả hiển thị trong GUI
+description:
+  - "&7Khi mất 50% máu, kích hoạt"
+  - "&7Adrenaline tăng sức mạnh!"
+  - ""
+  - "&ePassive: &fAdrenaline Rush"
+  - "&7- Strength III trong &e5 giây"
+  - "&7- Speed III trong &e10 giây"
+  - "&7- Cooldown: &e2 phút"
+
+# Icon trong GUI (Material name)
+icon: PLAYER_HEAD
+icon-texture: "" # Custom texture nếu muốn
+
+# Màu hiệu ứng particle (hex)
+color: "FFFFFF"

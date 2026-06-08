@@ -1,0 +1,17 @@
+# HoloRace - Config chính
+# RaceSMP.online
+
+# Cooldown random race (giây)
+random-cooldown: 1800
+
+# Số lần random tối đa lưu trong lịch sử mỗi người chơi
+max-history: 10
+
+# Prefix của plugin
+prefix: "&8[&6HoloRace&8] &r"
+
+# Màu sắc GUI chonrace
+gui:
+  title: "&6&lChọn Chủng Tộc"
+  rows: 6
+  fill-item: BLACK_STAINED_GLASS_PANE

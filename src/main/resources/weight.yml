@@ -1,0 +1,11 @@
+# HoloRace - Tỉ lệ random race
+# Race nào không có trong file này sẽ KHÔNG random ra được
+# và chỉ Admin mới sài được race đó (qua /holorace chonrace)
+#
+# Tổng tỉ lệ không cần phải bằng 100, plugin tự tính %
+
+weights:
+  toc-nguoi: 40
+  toc-ca: 30
+  toc-quy: 20
+  toc-khong-lo: 10

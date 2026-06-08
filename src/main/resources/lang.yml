@@ -1,0 +1,49 @@
+# HoloRace - Lang file (file "laugh" theo yêu cầu)
+# Chỉnh sửa các message tại đây, hỗ trợ màu &
+
+messages:
+  no-permission: "&cBạn không có quyền sử dụng lệnh này!"
+  player-only: "&cLệnh này chỉ dành cho người chơi!"
+  player-not-found: "&cKhông tìm thấy người chơi &e{player}&c!"
+  invalid-amount: "&cSố lượng không hợp lệ! Phải là số nguyên dương."
+  
+  # /holorace check
+  check-header: "&8&m----&r &6&lHoloRace - Thông Tin Race &8&m----"
+  check-current: "&eRace hiện tại: &f{race}"
+  check-no-race: "&eRace hiện tại: &7Chưa có race"
+  check-random-count: "&eSố lần đã random: &f{count}"
+  check-history-header: "&eLịch sử random:"
+  check-history-entry: "  &7#{index} &f{race}"
+  check-history-empty: "  &7Chưa có lịch sử"
+  check-footer: "&8&m-----------------------"
+
+  # /holorace give
+  give-success-sender: "&aĐã give &e{amount} &aitem Random Race cho &e{player}&a!"
+  give-success-receiver: "&aBạn nhận được &e{amount} &aitem &6Random Race&a!"
+  item-random-name: "&6&lRandom Race"
+  item-random-lore:
+    - "&7Chuột phải để random chủng tộc"
+    - "&7Cooldown: &e30 phút"
+  
+  # /holorace resetrace
+  reset-success-sender: "&aĐã reset race của &e{player}&a!"
+  reset-success-receiver: "&cChủng tộc của bạn đã bị reset bởi admin!"
+  
+  # /holorace chonrace
+  chonrace-gui-title: "&6&lChọn Chủng Tộc"
+  chonrace-select: "&aĐã chọn tộc &e{race}&a! Race cũ đã bị xóa."
+  chonrace-no-races: "&cKhông có race nào trong hệ thống!"
+  
+  # Random race item
+  random-cooldown: "&cBạn cần chờ &e{time} &cnữa!"
+  random-success: "&aBạn đã random được tộc &e{race}&a!"
+  random-replace: "&eRace cũ &f{old}&e đã bị thay thế bởi &f{new}&e!"
+  no-races-available: "&cHiện không có race nào khả dụng để random!"
+
+  # /holorace help
+  help-header: "&8&m----&r &6&lHoloRace - Trợ Giúp &8&m----"
+  help-check: "&e/holorace check &7- Xem race hiện tại và lịch sử"
+  help-give: "&e/holorace give <tên> <số lượng> &7- Give item Random Race"
+  help-resetrace: "&e/holorace resetrace <tên> &7- Reset race người chơi"
+  help-chonrace: "&e/holorace chonrace &7- Mở menu chọn chủng tộc"
+  help-footer: "&8&m-----------------------"
